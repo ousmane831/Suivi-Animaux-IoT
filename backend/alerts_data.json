@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "Batterie faible",
+        "message": "La batterie de l'animal Vache 001 est faible (15%)",
+        "type": "low_battery",
+        "severity": "warning",
+        "is_read": false,
+        "created_at": "2025-12-26T11:45:00Z",
+        "animal": {"id": 1, "name": "Vache 001"}
+    },
+    {
+        "id": 2,
+        "title": "Sortie de zone",
+        "message": "L'animal Mouton 002 a quitté la zone autorisée",
+        "type": "zone_exit",
+        "severity": "critical",
+        "is_read": false,
+        "created_at": "2025-12-26T11:30:00Z",
+        "animal": {"id": 2, "name": "Mouton 002"}
+    },
+    {
+        "id": 3,
+        "title": "Mouvement suspect",
+        "message": "Mouvement inhabituel détecté pour Vache 001",
+        "type": "suspicious_movement",
+        "severity": "warning",
+        "is_read": true,
+        "created_at": "2025-12-26T10:15:00Z",
+        "animal": {"id": 1, "name": "Vache 001"}
+    }
+]

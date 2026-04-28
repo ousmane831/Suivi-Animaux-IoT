@@ -1,0 +1,4 @@
+[
+    {"id": 1, "name": "Vache 001", "status": "active", "species": "cow", "battery_level": 85, "last_seen": "2025-12-26T12:00:00Z", "last_location": {"latitude": 14.7167, "longitude": -17.4677, "timestamp": "2025-12-26T12:00:00Z"}},
+    {"id": 2, "name": "Mouton 002", "status": "active", "species": "sheep", "battery_level": 92, "last_seen": "2025-12-26T11:30:00Z", "last_location": {"latitude": 14.7180, "longitude": -17.4690, "timestamp": "2025-12-26T11:30:00Z"}}
+]

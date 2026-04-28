@@ -1,0 +1,11 @@
+# Version simplifiée sans Celery/Redis pour MVP
+Django==3.2.25
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.2.2
+python-decouple==3.8
+django-cors-headers==4.3.1
+django-filter==23.3
+Pillow==10.1.0
+
+
+
